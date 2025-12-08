@@ -18,9 +18,9 @@ const Navbar = () => {
             <div>
                 <ul>
                 {navIcons.map(({id, img}) => (
-                    <il key={id}>
+                    <li key={id}>
                         <img src={img} className="icon-hover" alt={`icon-${id}`} />
-                    </il>
+                    </li>
 
                 ))}
                 </ul>
