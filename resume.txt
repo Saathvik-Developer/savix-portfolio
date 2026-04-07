@@ -1,0 +1,38 @@
+SAATHVIK VINNAKOTA  
+B.Tech CSE (Cyber Security) | Geethanjali College of Engineering & Technology | CGPA: 8.13 
+India | Email: work.saathvik@gmail.com | GitHub: Saathvik-Developer| Portfolio: __________ 
+TECHNICAL SKILLS 
+Languages : JavaScript, Python, C, Java 
+Frontend : React.js, Next.js, Tailwind CSS 
+Backend & BaaS : Firebase (Authentication, Firestore, Realtime DB) 
+Tools & Deployment : Git, Vercel 
+AI/ML: OpenCV, PyTorch, Prompt Engineering 
+PROJECTS 
+ WhatsApp Clone – Real-Time Messaging Platform | Next.js, Tailwind, Firebase  
+• Built full-stack real-time chat app with email authentication and live message sync. 
+• Implemented accurate 'last seen' tracking using Firebase listeners. 
+• Designed responsive UI and deployed on Vercel (gamerswhatsapp.vercel.app). 
+ Bumble Prep – AI Mock Interview Platform | Next.js, Tailwind, Vapi  
+• Developed voice-based AI interview simulator for realistic mock interview practice. 
+• Integrated real-time voice AI APIs and built end-to-end product independently. 
+• Focused on solving interview confidence gap for students. 
+ College Movie Booking Platform | React, Firebase  
+• Built live booking system for college movie screening (pokiri.vercel.app). 
+• Implemented real-time seat allocation and user authentication. 
+• Received ₹2000 appreciation reward for successful deployment. 
+ Gesture-Based Virtual Keyboard | Python, OpenCV, PyTorch  
+• Designed computer vision system to detect hand gestures and convert to typed input. 
+• Implemented gesture recognition pipeline using OpenCV and PyTorch. 
+LEADERSHIP & EXPERIENCE 
+Technical Lead – College Media & PR Agency  
+• Promoted from Video Editor to Technical Lead. 
+• Led technical execution of digital initiatives under strict event deadlines. 
+• Coordinated between creative and technical teams. 
+ACHIEVEMENTS 
+• 1st Prize – Integrated Steganography CTF, BITS Hyderabad Ethical Hacking Workshop. 
+• Awarded P4wnP1 device for top performance. 
+• Completed Prompt Engineering Workshop – IIT Hyderabad. 
+CORE STRENGTHS 
+• Self-taught developer since 8th grade. 
+• High adaptability and strong learning velocity. 
+• Ownership-driven, product-focused engineering mindset. 

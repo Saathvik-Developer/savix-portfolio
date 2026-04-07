@@ -77,52 +77,47 @@ const dockApps = [
 const blogPosts = [
     {
         id: 1,
-        date: "Sep 2, 2025",
-        title:
-            "TypeScript Explained: What It Is, Why It Matters, and How to Master It",
+        date: "Jan 1, 2026",
+        title: "My First Blog Post",
         image: "/images/blog1.png",
-        link: "https://jsmastery.com/blog/typescript-explained-what-it-is-why-it-matters-and-how-to-master-it",
+        link: "#",
     },
     {
         id: 2,
-        date: "Aug 28, 2025",
-        title: "The Ultimate Guide to Mastering Three.js for 3D Development",
+        date: "Feb 15, 2026",
+        title: "Learning React and Next.js",
         image: "/images/blog2.png",
-        link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-three-js-for-3d-development",
+        link: "#",
     },
     {
         id: 3,
-        date: "Aug 15, 2025",
-        title: "The Ultimate Guide to Mastering GSAP Animations",
+        date: "Mar 10, 2026",
+        title: "Building Interactive Portfolios",
         image: "/images/blog3.png",
-        link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-gsap-animations",
+        link: "#",
     },
 ];
 
 const techStack = [
     {
+        category: "Languages",
+        items: ["JavaScript", "Python", "C", "Java"],
+    },
+    {
         category: "Frontend",
-        items: ["React.js", "Next.js", "TypeScript"],
+        items: ["React.js", "Next.js", "Tailwind CSS"],
     },
     {
-        category: "Mobile",
-        items: ["React Native", "Expo"],
+        category: "Backend & BaaS",
+        items: ["Firebase", "Authentication", "Firestore", "Realtime DB"],
     },
     {
-        category: "Styling",
-        items: ["Tailwind CSS", "Sass", "CSS"],
+        category: "Tools & Deploy",
+        items: ["Git", "Vercel"],
     },
     {
-        category: "Backend",
-        items: ["Node.js", "Express", "NestJS", "Hono"],
-    },
-    {
-        category: "Database",
-        items: ["MongoDB", "PostgreSQL"],
-    },
-    {
-        category: "Dev Tools",
-        items: ["Git", "GitHub", "Docker"],
+        category: "AI/ML",
+        items: ["OpenCV", "PyTorch", "Prompt Engineering"],
     },
 ];
 
@@ -132,28 +127,14 @@ const socials = [
         text: "Github",
         icon: "/icons/github.svg",
         bg: "#f4656b",
-        link: "https://github.com/JavaScript-Mastery-Pro",
+        link: "https://github.com/Saathvik-Developer",
     },
     {
         id: 2,
-        text: "Platform",
-        icon: "/icons/atom.svg",
+        text: "Email",
+        icon: "/icons/user.svg",
         bg: "#4bcb63",
-        link: "https://jsmastery.com/",
-    },
-    {
-        id: 3,
-        text: "Twitter/X",
-        icon: "/icons/twitter.svg",
-        bg: "#ff866b",
-        link: "https://x.com/jsmasterypro",
-    },
-    {
-        id: 4,
-        text: "LinkedIn",
-        icon: "/icons/linkedin.svg",
-        bg: "#05b6f6",
-        link: "https://www.linkedin.com/company/javascriptmastery/posts/?feedView=all",
+        link: "mailto:work.saathvik@gmail.com",
     },
 ];
 
@@ -188,19 +169,19 @@ const photosLinks = [
 const gallery = [
     {
         id: 1,
-        img: "/images/gal1.png",
+        img: "/portfolio/1000092324.jpg.jpeg",
     },
     {
         id: 2,
-        img: "/images/gal2.png",
+        img: "/portfolio/1000092325.jpg.jpeg",
     },
     {
         id: 3,
-        img: "/images/gal3.png",
+        img: "/portfolio/1000092327.jpg.jpeg",
     },
     {
         id: 4,
-        img: "/images/gal4.png",
+        img: "/portfolio/1000092320.jpg.jpeg",
     },
 ];
 
@@ -225,7 +206,7 @@ const WORK_LOCATION = {
         // ▶ Project 1
         {
             id: 5,
-            name: "Nike Ecommerce Website Application",
+            name: "WhatsApp Clone",
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-10 left-5", // icon position inside Finder
@@ -233,44 +214,25 @@ const WORK_LOCATION = {
             children: [
                 {
                     id: 1,
-                    name: "Nike Project.txt",
+                    name: "WhatsApp Clone.txt",
                     icon: "/images/txt.png",
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 left-10",
                     description: [
-                        "The Nike eCommerce website is a sleek and modern platform designed for shopping the latest Nike collections.",
-                        "Instead of a simple online store, it delivers an immersive experience with bold visuals, interactive product displays, and smooth navigation.",
-                        "Think of it like walking into a flagship Nike store—but right from your phone or laptop.",
-                        "It's built with Next.js and Tailwind, ensuring fast performance, responsive design, and a clean, premium look.",
+                        "Real-Time Messaging Platform | Next.js, Tailwind, Firebase",
+                        "Built full-stack real-time chat app with email authentication and live message sync.",
+                        "Implemented accurate 'last seen' tracking using Firebase listeners.",
                     ],
                 },
                 {
                     id: 2,
-                    name: "nike.com",
+                    name: "gamerswhatsapp.com",
                     icon: "/images/safari.png",
                     kind: "file",
                     fileType: "url",
-                    href: "https://youtu.be/fZdTYswuZjU?si=Awjl-pIst9e09_UU",
+                    href: "https://gamerswhatsapp.vercel.app",
                     position: "top-10 right-20",
-                },
-                {
-                    id: 4,
-                    name: "nike.png",
-                    icon: "/images/image.png",
-                    kind: "file",
-                    fileType: "img",
-                    position: "top-52 right-80",
-                    imageUrl: "/images/project-1.png",
-                },
-                {
-                    id: 5,
-                    name: "Design.fig",
-                    icon: "/images/plain.png",
-                    kind: "file",
-                    fileType: "fig",
-                    href: "https://google.com",
-                    position: "top-60 right-20",
                 },
             ],
         },
@@ -278,7 +240,7 @@ const WORK_LOCATION = {
         // ▶ Project 2
         {
             id: 6,
-            name: "AI Resume Analyzer",
+            name: "Bumble Prep",
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-52 right-80",
@@ -286,44 +248,17 @@ const WORK_LOCATION = {
             children: [
                 {
                     id: 1,
-                    name: "AI Resume Analyzer Project.txt",
+                    name: "Bumble Prep.txt",
                     icon: "/images/txt.png",
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 right-10",
                     description: [
-                        "AI Resume Analyzer is a smart tool that helps you perfect your resume with instant feedback.",
-                        "Instead of guessing what recruiters want, you get AI-powered insights on keywords, formatting, and overall impact.",
-                        "Think of it like having a career coach—pointing out strengths, fixing weaknesses, and boosting your chances of landing interviews.",
-                        "It's built with Next.js and Tailwind, so it runs fast, looks professional, and works seamlessly on any device.",
+                        "AI Mock Interview Platform | Next.js, Tailwind, Vapi",
+                        "Developed voice-based AI interview simulator for realistic mock interview practice.",
+                        "Integrated real-time voice AI APIs and built end-to-end product independently.",
+                        "Focused on solving interview confidence gap for students.",
                     ],
-                },
-                {
-                    id: 2,
-                    name: "ai-resume-analyzer.com",
-                    icon: "/images/safari.png",
-                    kind: "file",
-                    fileType: "url",
-                    href: "https://youtu.be/iYOz165wGkQ?si=R1hs8Legl200m0Cl",
-                    position: "top-20 left-20",
-                },
-                {
-                    id: 4,
-                    name: "ai-resume-analyzer.png",
-                    icon: "/images/image.png",
-                    kind: "file",
-                    fileType: "img",
-                    position: "top-52 left-80",
-                    imageUrl: "/images/project-2.png",
-                },
-                {
-                    id: 5,
-                    name: "Design.fig",
-                    icon: "/images/plain.png",
-                    kind: "file",
-                    fileType: "fig",
-                    href: "https://google.com",
-                    position: "top-60 left-5",
                 },
             ],
         },
@@ -331,7 +266,7 @@ const WORK_LOCATION = {
         // ▶ Project 3
         {
             id: 7,
-            name: "Food Delivery App",
+            name: "Movie Booking Platform",
             icon: "/images/folder.png",
             kind: "folder",
             position: "top-10 left-80",
@@ -339,44 +274,50 @@ const WORK_LOCATION = {
             children: [
                 {
                     id: 1,
-                    name: "Food Delivery App Project.txt",
+                    name: "Movie Booking.txt",
                     icon: "/images/txt.png",
                     kind: "file",
                     fileType: "txt",
                     position: "top-5 left-10",
                     description: [
-                        "Our Food Delivery App is a fast and convenient way to order meals from your favorite restaurants.",
-                        "Instead of making calls or waiting in line, you can browse menus, customize orders, and track deliveries in real time.",
-                        "Think of it like having your favorite restaurants in your pocket—ready to deliver anytime, anywhere.",
-                        "It’s built with React Native, so it works smoothly on both iOS and Android with a clean, modern design.",
+                        "College Movie Booking Platform | React, Firebase",
+                        "Built live booking system for college movie screening (pokiri.vercel.app).",
+                        "Implemented real-time seat allocation and user authentication.",
+                        "Received ₹2000 appreciation reward for successful deployment.",
                     ],
                 },
                 {
                     id: 2,
-                    name: "food-delivery-app.com",
+                    name: "pokiri.com",
                     icon: "/images/safari.png",
                     kind: "file",
                     fileType: "url",
-                    href: "https://youtu.be/LKrX390fJMw?si=cExkuVhf2DTV9G2-",
+                    href: "https://pokiri.vercel.app",
                     position: "top-10 right-20",
                 },
+            ],
+        },
+        // ▶ Project 4
+        {
+            id: 8,
+            name: "Virtual Keyboard",
+            icon: "/images/folder.png",
+            kind: "folder",
+            position: "top-52 left-10",
+            windowPosition: "top-[40vh] left-10",
+            children: [
                 {
-                    id: 4,
-                    name: "food-delivery-app.png",
-                    icon: "/images/image.png",
+                    id: 1,
+                    name: "Virtual Keyboard.txt",
+                    icon: "/images/txt.png",
                     kind: "file",
-                    fileType: "img",
-                    position: "top-52 right-80",
-                    imageUrl: "/images/project-3.png",
-                },
-                {
-                    id: 5,
-                    name: "Design.fig",
-                    icon: "/images/plain.png",
-                    kind: "file",
-                    fileType: "fig",
-                    href: "https://google.com",
-                    position: "top-60 right-20",
+                    fileType: "txt",
+                    position: "top-5 left-10",
+                    description: [
+                        "Gesture-Based Virtual Keyboard | Python, OpenCV, PyTorch",
+                        "Designed computer vision system to detect hand gestures and convert to typed input.",
+                        "Implemented gesture recognition pipeline using OpenCV and PyTorch.",
+                    ],
                 },
             ],
         },
@@ -397,7 +338,7 @@ const ABOUT_LOCATION = {
             kind: "file",
             fileType: "img",
             position: "top-10 left-5",
-            imageUrl: "/images/adrian.jpg",
+            imageUrl: "/portfolio/1000092323.webp",
         },
         {
             id: 2,
@@ -406,7 +347,7 @@ const ABOUT_LOCATION = {
             kind: "file",
             fileType: "img",
             position: "top-28 right-72",
-            imageUrl: "/images/adrian-2.jpg",
+            imageUrl: "/portfolio/1000092320.jpg.jpeg",
         },
         {
             id: 3,
@@ -415,7 +356,7 @@ const ABOUT_LOCATION = {
             kind: "file",
             fileType: "img",
             position: "top-52 left-80",
-            imageUrl: "/images/adrian-3.jpeg",
+            imageUrl: "/portfolio/1000092322.jpg.jpeg",
         },
         {
             id: 4,
@@ -425,12 +366,13 @@ const ABOUT_LOCATION = {
             fileType: "txt",
             position: "top-60 left-5",
             subtitle: "Meet the Developer Behind the Code",
-            image: "/images/adrian.jpg",
+            image: "/portfolio/1000092323.webp",
             description: [
-                "Hey! I’m Adrian 👋, a web developer who enjoys building sleek, interactive websites that actually work well.",
-                "I specialize in JavaScript, React, and Next.js—and I love making things feel smooth, fast, and just a little bit delightful.",
-                "I’m big on clean UI, good UX, and writing code that doesn’t need a search party to debug.",
-                "Outside of dev work, you'll find me tweaking layouts at 2AM, sipping overpriced coffee, or impulse-buying gadgets I absolutely convinced myself I needed 😅",
+                "Hey! I’m Saathvik 👋, a B.Tech CSE (Cyber Security) student at Geethanjali College of Engineering & Technology.",
+                "I've been a self-taught developer since 8th grade, with an ownership-driven, product-focused engineering mindset.",
+                "I specialize in JavaScript, React.js, Next.js, and integrating AI/ML workflows using OpenCV and PyTorch.",
+                "Currently, I am also the Technical Lead at a College Media & PR Agency where I coordinate creative and technical teams.",
+                "When I'm not building real-time apps, you'll find me winning CTFs or participating in prompt engineering workshops!"
             ],
         },
     ],

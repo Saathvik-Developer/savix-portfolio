@@ -1,16 +1,28 @@
 import dayjs from 'dayjs';
 import {navIcons, navLinks} from "#constants/index.js";
+import { useWindows } from "#store/window.js";
 
 const Navbar = () => {
+    const { openWindow, closeWindow, windows } = useWindows();
+
+    const toggle = (type) => {
+        const window = windows[type]
+        if (window && window.isOpen) {
+            closeWindow(type)
+        } else if (window) {
+            openWindow(type)
+        }
+    }
+
     return (
         <nav>
             <div>
                 <img src='/images/logo.svg' alt='logo' />
                 <p className="font-bold">Saathvik's Portfolio</p>
                 <ul>
-                    {navLinks.map(({id, name}) => (
+                    {navLinks.map(({id, name, type}) => (
                         <li key={id}>
-                            <p>{name}</p>
+                            <p onClick={() => toggle(type)}>{name}</p>
                         </li>
                     ))}
                 </ul>
@@ -18,9 +30,9 @@ const Navbar = () => {
             <div>
                 <ul>
                 {navIcons.map(({id, img}) => (
-                    <il key={id}>
+                  <li key={id}>
                         <img src={img} className="icon-hover" alt={`icon-${id}`} />
-                    </il>
+                  </li>
 
                 ))}
                 </ul>

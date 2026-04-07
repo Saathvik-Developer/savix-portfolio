@@ -4,7 +4,7 @@ import Welcome from '#components/Welcome.jsx'
 import Dock from '#components/Dock.jsx'
 import gsap from 'gsap'
 import { Draggable } from 'gsap/Draggable'
-import { TerminalWindow } from '#windows'
+import { TerminalWindow, SafariWindow, FinderWindow, PhotosWindow, ContactWindow, ResumeWindow, TxtFileWindow, ImgFileWindow } from '#windows'
 
 
 gsap.registerPlugin(Draggable)
@@ -15,7 +15,14 @@ const App = () => {
           <Welcome />
           <Dock />
 
+          <FinderWindow />
           <TerminalWindow />
+          <SafariWindow />
+          <PhotosWindow />
+          <ContactWindow />
+          <ResumeWindow />
+          <TxtFileWindow />
+          <ImgFileWindow />
         </main>
     )
 }
